@@ -1,0 +1,6 @@
+{
+  "name": "Keycraft",
+  "description": "An interactive touch-typing mastery studio and multi-game arcade combining structured TypingClub lessons, Keybr adaptive drills, N-gram rhythm training, Monkeytype analytics, arcade shooters, racing, and calibrated AI coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
